@@ -1,0 +1,21 @@
+# ninja log v7
+1	10	1795950706195580313	catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-mkdir	4ccddb59c49aea3f
+1	10	1795950706195580313	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-mkdir	4ccddb59c49aea3f
+10	7003	1795950713188564420	catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-download	89a90da6faecf257
+10	7003	1795950713188564420	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-download	89a90da6faecf257
+7003	7011	1795950713188564420	catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-update	32a9e94d209285ad
+7003	7011	1795950713188564420	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-update	32a9e94d209285ad
+7011	7019	1795950713204564384	catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-patch	cb3a06dcf6c5f754
+7011	7019	1795950713204564384	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-patch	cb3a06dcf6c5f754
+7019	7028	1795950713213564363	catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-configure	3b7a9484666fae8c
+7019	7028	1795950713213564363	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-configure	3b7a9484666fae8c
+7028	7037	1795950713221564345	catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-build	ef7d8ccc7e58f7bd
+7028	7037	1795950713221564345	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-build	ef7d8ccc7e58f7bd
+7037	7045	1795950713230564325	catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-install	df5316a8d0af4bd
+7037	7045	1795950713230564325	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-install	df5316a8d0af4bd
+7045	7054	1795950713239564305	catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-test	4d81df2b217d4209
+7045	7054	1795950713239564305	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-test	4d81df2b217d4209
+7054	7067	1795950713251564277	CMakeFiles/catch2-populate-complete	196b3d40d06528a0
+7054	7067	1795950713251564277	catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-done	196b3d40d06528a0
+7054	7067	1795950713251564277	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-subbuild/CMakeFiles/catch2-populate-complete	196b3d40d06528a0
+7054	7067	1795950713251564277	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/catch2-populate-done	196b3d40d06528a0

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

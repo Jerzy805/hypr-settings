@@ -1,0 +1,24 @@
+hypr-settings/
+├── CMakeLists.txt
+├── core/
+│   ├── CMakeLists.txt
+│   ├── include/hs/
+│   │   └── sysinfo/
+│   │       ├── os_release.hpp
+│   │       ├── cpu.hpp
+│   │       ├── memory.hpp
+│   │       ├── gpu.hpp
+│   │       ├── disk.hpp
+│   │       └── sysinfo.hpp      // agregat, publiczne API
+│   └── src/
+│       └── sysinfo/
+│           ├── os_release.cpp
+│           └── ...
+├── cli/                          // prosty program do testowania backendu
+│   ├── CMakeLists.txt
+│   └── main.cpp
+├── tests/
+│   ├── CMakeLists.txt
+│   └── sysinfo/
+│       └── os_release_test.cpp
+└── gui/                          // na razie puste, Qt później

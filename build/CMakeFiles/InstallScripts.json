@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/cmake_install.cmake",
+		"/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/core/cmake_install.cmake",
+		"/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/cli/cmake_install.cmake",
+		"/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/cmake_install.cmake",
+		"/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/cmake_install.cmake",
+		"/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

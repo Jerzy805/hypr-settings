@@ -1,0 +1,3 @@
+add_library(hs_core INTERFACE)
+target_include_directories(hs_core INTERFACE include)
+target_compile_features(hs_core INTERFACE cxx_std_20)
