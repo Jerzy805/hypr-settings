@@ -45,7 +45,7 @@ namespace hs::sysinfo
 		}
 
 		public:
-		static OsRelease fromText(std::string_view text)
+		static OsRelease from_text(std::string_view text)
 		{
 			std::unordered_map<std::string, std::string> values;
 
@@ -81,7 +81,7 @@ namespace hs::sysinfo
 		}
 
 		// Czyta plik z systemu; nullopt, jeśli żadnego nie ma
-		static std::optional<OsRelease> fromSystem()
+		static std::optional<OsRelease> from_system()
 		{
 			for (const char* path : {"/etc/os-release", "/usr/lib/os-release"})
 			{
