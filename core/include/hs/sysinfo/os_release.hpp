@@ -93,7 +93,7 @@ namespace hs::sysinfo
 
 				std::ostringstream buffer;
 				buffer << file.rdbuf();
-				return fromText(buffer.str());
+				return from_text(buffer.str());
 			}
 
 			return std::nullopt;

@@ -1,9 +1,9 @@
 hs_tests_NOT_BUILT-b12d07c 0 0
-OsRelease: pelny plik w stylu Archa 2 0.00056761
-OsRelease: pusty tekst daje wartosci domyslne 2 0.000440184
-OsRelease: apostrofy 1 0.000890649
-OsRelease: CRLF 1 0.000934353
-OsRelease: podobny klucz nie nadpisuje wlasciwego 1 0.00100821
-OsRelease: pusta wartosc to nie brak 1 0.000917658
-OsRelease: linia bez '=' jest ignorowana 1 0.00100857
+OsRelease: pelny plik w stylu Archa 5 0.000228
+OsRelease: pusty tekst daje wartosci domyslne 5 0.000194768
+OsRelease: apostrofy 4 0.000301963
+OsRelease: CRLF 4 0.000263038
+OsRelease: podobny klucz nie nadpisuje wlasciwego 4 0.00026677
+OsRelease: pusta wartosc to nie brak 4 0.000254067
+OsRelease: linia bez '=' jest ignorowana 4 0.000249045
 ---

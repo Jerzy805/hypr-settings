@@ -5,7 +5,7 @@ using hs::sysinfo::OsRelease;
 
 TEST_CASE("OsRelease: pelny plik w stylu Archa")
 {
-	const auto os = OsRelease::fromText(
+	const auto os = OsRelease::from_text(
 		"# komentarz\n"
 		"NAME=\"Arch Linux\"\n"
 		"PRETTY_NAME=\"Arch Linux\"\n"
@@ -21,7 +21,7 @@ TEST_CASE("OsRelease: pelny plik w stylu Archa")
 
 TEST_CASE("OsRelease: pusty tekst daje wartosci domyslne")
 {
-	const auto os = OsRelease::fromText("");
+	const auto os = OsRelease::from_text("");
 
 	REQUIRE(os.get_name() == "Linux");
 	REQUIRE(os.get_id() == "linux");
@@ -30,20 +30,20 @@ TEST_CASE("OsRelease: pusty tekst daje wartosci domyslne")
 
 TEST_CASE("OsRelease: apostrofy")
 {
-	const auto os = OsRelease::fromText("ID='x'\n");
+	const auto os = OsRelease::from_text("ID='x'\n");
 	REQUIRE(os.get_id() == "x");
 }
 
 TEST_CASE("OsRelease: CRLF")
 {
-	const auto os = OsRelease::fromText("ID=arch\r\nNAME=\"Arch\"\r\n");
+	const auto os = OsRelease::from_text("ID=arch\r\nNAME=\"Arch\"\r\n");
 	REQUIRE(os.get_id() == "arch");
 	REQUIRE(os.get_name() == "Arch");
 }
 
 TEST_CASE("OsRelease: podobny klucz nie nadpisuje wlasciwego")
 {
-	const auto os = OsRelease::fromText(
+	const auto os = OsRelease::from_text(
 		"PRETTY_NAME=\"Dobre\"\n"
 		"PRETTY_NAME_X=\"Zle\"\n");
 	REQUIRE(os.get_pretty_name() == "Dobre");
@@ -51,13 +51,13 @@ TEST_CASE("OsRelease: podobny klucz nie nadpisuje wlasciwego")
 
 TEST_CASE("OsRelease: pusta wartosc to nie brak")
 {
-	const auto os = OsRelease::fromText("BUILD_ID=\n");
+	const auto os = OsRelease::from_text("BUILD_ID=\n");
 	REQUIRE(os.get_build_id().has_value());
 	REQUIRE(os.get_build_id()->empty());
 }
 
 TEST_CASE("OsRelease: linia bez '=' jest ignorowana")
 {
-	const auto os = OsRelease::fromText("smieci\nID=arch\n");
+	const auto os = OsRelease::from_text("smieci\nID=arch\n");
 	REQUIRE(os.get_id() == "arch");
 }

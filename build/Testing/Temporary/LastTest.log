@@ -1,14 +1,14 @@
-Start testing: Nov 29 12:16 CET
+Start testing: Nov 30 22:15 CET
 ----------------------------------------------------------
 1/7 Testing: OsRelease: pelny plik w stylu Archa
 1/7 Test: OsRelease: pelny plik w stylu Archa
 Command: "/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/hs_tests" "OsRelease: pelny plik w stylu Archa"
 Directory: /home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests
-"OsRelease: pelny plik w stylu Archa" start time: Nov 29 12:16 CET
+"OsRelease: pelny plik w stylu Archa" start time: Nov 30 22:15 CET
 Output:
 ----------------------------------------------------------
 Filters: "OsRelease: pelny plik w stylu Archa"
-Randomness seeded to: 2078771478
+Randomness seeded to: 3995628076
 ===============================================================================
 All tests passed (4 assertions in 1 test case)
 
@@ -16,7 +16,7 @@ All tests passed (4 assertions in 1 test case)
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"OsRelease: pelny plik w stylu Archa" end time: Nov 29 12:16 CET
+"OsRelease: pelny plik w stylu Archa" end time: Nov 30 22:15 CET
 "OsRelease: pelny plik w stylu Archa" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -24,11 +24,11 @@ Test Passed.
 2/7 Test: OsRelease: pusty tekst daje wartosci domyslne
 Command: "/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/hs_tests" "OsRelease: pusty tekst daje wartosci domyslne"
 Directory: /home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests
-"OsRelease: pusty tekst daje wartosci domyslne" start time: Nov 29 12:16 CET
+"OsRelease: pusty tekst daje wartosci domyslne" start time: Nov 30 22:15 CET
 Output:
 ----------------------------------------------------------
 Filters: "OsRelease: pusty tekst daje wartosci domyslne"
-Randomness seeded to: 3617800503
+Randomness seeded to: 1396276232
 ===============================================================================
 All tests passed (3 assertions in 1 test case)
 
@@ -36,7 +36,7 @@ All tests passed (3 assertions in 1 test case)
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"OsRelease: pusty tekst daje wartosci domyslne" end time: Nov 29 12:16 CET
+"OsRelease: pusty tekst daje wartosci domyslne" end time: Nov 30 22:15 CET
 "OsRelease: pusty tekst daje wartosci domyslne" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -44,11 +44,11 @@ Test Passed.
 3/7 Test: OsRelease: apostrofy
 Command: "/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/hs_tests" "OsRelease: apostrofy"
 Directory: /home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests
-"OsRelease: apostrofy" start time: Nov 29 12:16 CET
+"OsRelease: apostrofy" start time: Nov 30 22:15 CET
 Output:
 ----------------------------------------------------------
 Filters: "OsRelease: apostrofy"
-Randomness seeded to: 3297040116
+Randomness seeded to: 1409557725
 ===============================================================================
 All tests passed (1 assertion in 1 test case)
 
@@ -56,7 +56,7 @@ All tests passed (1 assertion in 1 test case)
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"OsRelease: apostrofy" end time: Nov 29 12:16 CET
+"OsRelease: apostrofy" end time: Nov 30 22:15 CET
 "OsRelease: apostrofy" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -64,11 +64,11 @@ Test Passed.
 4/7 Test: OsRelease: CRLF
 Command: "/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/hs_tests" "OsRelease: CRLF"
 Directory: /home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests
-"OsRelease: CRLF" start time: Nov 29 12:16 CET
+"OsRelease: CRLF" start time: Nov 30 22:15 CET
 Output:
 ----------------------------------------------------------
 Filters: "OsRelease: CRLF"
-Randomness seeded to: 4038150083
+Randomness seeded to: 1208837095
 ===============================================================================
 All tests passed (2 assertions in 1 test case)
 
@@ -76,7 +76,7 @@ All tests passed (2 assertions in 1 test case)
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"OsRelease: CRLF" end time: Nov 29 12:16 CET
+"OsRelease: CRLF" end time: Nov 30 22:15 CET
 "OsRelease: CRLF" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -84,11 +84,11 @@ Test Passed.
 5/7 Test: OsRelease: podobny klucz nie nadpisuje wlasciwego
 Command: "/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/hs_tests" "OsRelease: podobny klucz nie nadpisuje wlasciwego"
 Directory: /home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests
-"OsRelease: podobny klucz nie nadpisuje wlasciwego" start time: Nov 29 12:16 CET
+"OsRelease: podobny klucz nie nadpisuje wlasciwego" start time: Nov 30 22:15 CET
 Output:
 ----------------------------------------------------------
 Filters: "OsRelease: podobny klucz nie nadpisuje wlasciwego"
-Randomness seeded to: 92568958
+Randomness seeded to: 1196048340
 ===============================================================================
 All tests passed (1 assertion in 1 test case)
 
@@ -96,7 +96,7 @@ All tests passed (1 assertion in 1 test case)
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"OsRelease: podobny klucz nie nadpisuje wlasciwego" end time: Nov 29 12:16 CET
+"OsRelease: podobny klucz nie nadpisuje wlasciwego" end time: Nov 30 22:15 CET
 "OsRelease: podobny klucz nie nadpisuje wlasciwego" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -104,11 +104,11 @@ Test Passed.
 6/7 Test: OsRelease: pusta wartosc to nie brak
 Command: "/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/hs_tests" "OsRelease: pusta wartosc to nie brak"
 Directory: /home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests
-"OsRelease: pusta wartosc to nie brak" start time: Nov 29 12:16 CET
+"OsRelease: pusta wartosc to nie brak" start time: Nov 30 22:15 CET
 Output:
 ----------------------------------------------------------
 Filters: "OsRelease: pusta wartosc to nie brak"
-Randomness seeded to: 265641196
+Randomness seeded to: 2661726363
 ===============================================================================
 All tests passed (2 assertions in 1 test case)
 
@@ -116,7 +116,7 @@ All tests passed (2 assertions in 1 test case)
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"OsRelease: pusta wartosc to nie brak" end time: Nov 29 12:16 CET
+"OsRelease: pusta wartosc to nie brak" end time: Nov 30 22:15 CET
 "OsRelease: pusta wartosc to nie brak" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -124,11 +124,11 @@ Test Passed.
 7/7 Test: OsRelease: linia bez '=' jest ignorowana
 Command: "/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/hs_tests" "OsRelease: linia bez '=' jest ignorowana"
 Directory: /home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests
-"OsRelease: linia bez '=' jest ignorowana" start time: Nov 29 12:16 CET
+"OsRelease: linia bez '=' jest ignorowana" start time: Nov 30 22:15 CET
 Output:
 ----------------------------------------------------------
 Filters: "OsRelease: linia bez '=' jest ignorowana"
-Randomness seeded to: 2187982290
+Randomness seeded to: 2843699561
 ===============================================================================
 All tests passed (1 assertion in 1 test case)
 
@@ -136,8 +136,8 @@ All tests passed (1 assertion in 1 test case)
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"OsRelease: linia bez '=' jest ignorowana" end time: Nov 29 12:16 CET
+"OsRelease: linia bez '=' jest ignorowana" end time: Nov 30 22:15 CET
 "OsRelease: linia bez '=' jest ignorowana" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Nov 29 12:16 CET
+End testing: Nov 30 22:15 CET
