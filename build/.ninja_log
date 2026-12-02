@@ -93,7 +93,7 @@
 4792	5719	1795950718088553285	_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_test_case_tracker.cpp.o	7d6f2eb7a4c7ec2b
 4196	5774	1795950717492597645	_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_run_context.cpp.o	5a46aa6dc60f5b39
 5102	5796	1795950718397552583	_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_test_spec_parser.cpp.o	442e9a41e11ebd7a
-6	637	1796236308898550152	cli/CMakeFiles/hs_cli.dir/main.cpp.o	8f2c24126d6c2db5
+2	597	1796239229351706796	cli/CMakeFiles/hs_cli.dir/main.cpp.o	8f2c24126d6c2db5
 5145	5917	1795950718440552485	_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_textflow.cpp.o	a95ea793e9cf3ae8
 5219	5958	1795950718514552317	_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/internal/catch_xmlwriter.cpp.o	92cc62d44db62b79
 5228	6229	1795950718523552296	_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers.cpp.o	56119ee1b4885676
@@ -110,48 +110,39 @@
 5554	7409	1795950718849551556	_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/matchers/catch_matchers_string.cpp.o	d5772260634e4a00
 3	111	1795950767615440744	_deps/catch2-build/src/libCatch2.a	41f8f3e0a5a81580
 111	130	1795950767723440499	_deps/catch2-build/src/libCatch2Main.a	4a509787808be0a3
-711	847	1796236309738539127	tests/hs_tests	f2c4e0884686db04
-711	847	1796236309738539127	tests/hs_tests-b12d07c_tests.cmake	f2c4e0884686db04
-711	847	1796236309738539127	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/hs_tests-b12d07c_tests.cmake	f2c4e0884686db04
-637	677	1796236309529541870	cli/hs_cli	a0899c823f18118a
-1	134	1796238922966689582	build.ninja	a916df4afa3e6421
-1	134	1796238922959539253	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/cmake_install.cmake	a916df4afa3e6421
-1	134	1796238922960408926	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/core/cmake_install.cmake	a916df4afa3e6421
-1	134	1796238922960945206	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/cli/cmake_install.cmake	a916df4afa3e6421
-1	134	1796238922960975326	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/cmake_install.cmake	a916df4afa3e6421
-1	134	1796238922961715388	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/cmake_install.cmake	a916df4afa3e6421
-1	134	1796238922965676740	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/src/cmake_install.cmake	a916df4afa3e6421
-1	134	1796238922960377272	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/CTestTestfile.cmake	a916df4afa3e6421
-1	134	1796238922961684369	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/CTestTestfile.cmake	a916df4afa3e6421
-1	134	1796238922961856805	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/CTestTestfile.cmake	a916df4afa3e6421
-1	134	1796238922966189315	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/src/CTestTestfile.cmake	a916df4afa3e6421
+576	702	1796239165091088294	tests/hs_tests	95aa8c4a2040bac5
+576	702	1796239165091088294	tests/hs_tests-b12d07c_tests.cmake	95aa8c4a2040bac5
+576	702	1796239165091088294	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/hs_tests-b12d07c_tests.cmake	95aa8c4a2040bac5
+597	634	1796239229946799666	cli/hs_cli	a0899c823f18118a
+1	136	1796248266183166055	build.ninja	a916df4afa3e6421
+1	136	1796248266176599740	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/cmake_install.cmake	a916df4afa3e6421
+1	136	1796248266176726445	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/core/cmake_install.cmake	a916df4afa3e6421
+1	136	1796248266177274360	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/cli/cmake_install.cmake	a916df4afa3e6421
+1	136	1796248266177910493	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/cmake_install.cmake	a916df4afa3e6421
+1	136	1796248266178041179	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/cmake_install.cmake	a916df4afa3e6421
+1	136	1796248266181918637	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/src/cmake_install.cmake	a916df4afa3e6421
+1	136	1796248266176696600	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/CTestTestfile.cmake	a916df4afa3e6421
+1	136	1796248266178012432	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/CTestTestfile.cmake	a916df4afa3e6421
+1	136	1796248266178187181	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/CTestTestfile.cmake	a916df4afa3e6421
+1	136	1796248266182681877	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/src/CTestTestfile.cmake	a916df4afa3e6421
 2	533	1796073469557003847	tests/CMakeFiles/hs_tests.dir/sysinfo/memory_test.cpp.o	29000808c1ce7745
 3	504	1796203291025824921	tests/CMakeFiles/hs_tests.dir/detail/string_utils.cpp.o	2227b5f079523b3b
 3	566	1796216446127690588	tests/CMakeFiles/hs_tests.dir/detail/string_utils_test.cpp.o	16b25bd69430932d
 6	711	1796236308900010284	tests/CMakeFiles/hs_tests.dir/sysinfo/cpu_test.cpp.o	278a8fae0f1dc8fa
 2	601	1796216861956911251	tests/CMakeFiles/hs_tests.dir/detail/file_utils_test.cpp.o	f9dbde99b37cbd96
-1	136	1796238922966689582	build.ninja	a916df4afa3e6421
-1	136	1796238922966689582	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/cmake_install.cmake	a916df4afa3e6421
-1	136	1796238922966689582	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/core/cmake_install.cmake	a916df4afa3e6421
-1	136	1796238922966689582	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/cli/cmake_install.cmake	a916df4afa3e6421
-1	136	1796238922966689582	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/cmake_install.cmake	a916df4afa3e6421
-1	136	1796238922966689582	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/cmake_install.cmake	a916df4afa3e6421
-1	136	1796238922966689582	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/src/cmake_install.cmake	a916df4afa3e6421
-1	136	1796238922966689582	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/CTestTestfile.cmake	a916df4afa3e6421
-1	136	1796238922966689582	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/CTestTestfile.cmake	a916df4afa3e6421
-1	136	1796238922966689582	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/CTestTestfile.cmake	a916df4afa3e6421
-1	136	1796238922966689582	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/src/CTestTestfile.cmake	a916df4afa3e6421
-2	568	1796239018582333565	tests/CMakeFiles/hs_tests.dir/sysinfo/uptime_test.cpp.o	bd6aa925a6031073
-568	694	1796239019273317902	tests/hs_tests	95aa8c4a2040bac5
-568	694	1796239019273317902	tests/hs_tests-b12d07c_tests.cmake	95aa8c4a2040bac5
-568	694	1796239019273317902	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/hs_tests-b12d07c_tests.cmake	95aa8c4a2040bac5
-3	577	1796239093815649002	tests/CMakeFiles/hs_tests.dir/sysinfo/uptime_test.cpp.o	bd6aa925a6031073
-577	721	1796239094532633141	tests/hs_tests	95aa8c4a2040bac5
-577	721	1796239094532633141	tests/hs_tests-b12d07c_tests.cmake	95aa8c4a2040bac5
-577	721	1796239094532633141	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/hs_tests-b12d07c_tests.cmake	95aa8c4a2040bac5
 3	576	1796239164393103427	tests/CMakeFiles/hs_tests.dir/sysinfo/uptime_test.cpp.o	bd6aa925a6031073
-576	702	1796239165091088294	tests/hs_tests	95aa8c4a2040bac5
-576	702	1796239165091088294	tests/hs_tests-b12d07c_tests.cmake	95aa8c4a2040bac5
-576	702	1796239165091088294	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/hs_tests-b12d07c_tests.cmake	95aa8c4a2040bac5
-2	597	1796239229351706796	cli/CMakeFiles/hs_cli.dir/main.cpp.o	8f2c24126d6c2db5
-597	634	1796239229946799666	cli/hs_cli	a0899c823f18118a
+1	137	1796248266183166055	build.ninja	a916df4afa3e6421
+1	137	1796248266183166055	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/cmake_install.cmake	a916df4afa3e6421
+1	137	1796248266183166055	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/core/cmake_install.cmake	a916df4afa3e6421
+1	137	1796248266183166055	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/cli/cmake_install.cmake	a916df4afa3e6421
+1	137	1796248266183166055	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/cmake_install.cmake	a916df4afa3e6421
+1	137	1796248266183166055	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/cmake_install.cmake	a916df4afa3e6421
+1	137	1796248266183166055	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/src/cmake_install.cmake	a916df4afa3e6421
+1	137	1796248266183166055	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/CTestTestfile.cmake	a916df4afa3e6421
+1	137	1796248266183166055	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/CTestTestfile.cmake	a916df4afa3e6421
+1	137	1796248266183166055	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/CTestTestfile.cmake	a916df4afa3e6421
+1	137	1796248266183166055	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/src/CTestTestfile.cmake	a916df4afa3e6421
+2	8	1796248266187712385	tests/CMakeFiles/hs_tests.dir/sysinfo/host_test.cpp.o	782ee8c502278b0b
+8	134	1796248266319715454	tests/hs_tests	faf5ee3b03367b51
+8	134	1796248266319715454	tests/hs_tests-b12d07c_tests.cmake	faf5ee3b03367b51
+8	134	1796248266319715454	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/hs_tests-b12d07c_tests.cmake	faf5ee3b03367b51

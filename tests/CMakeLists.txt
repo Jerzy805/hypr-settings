@@ -18,6 +18,7 @@ add_executable(hs_tests
     sysinfo/cpu_test.cpp
     detail/file_utils_test.cpp
     sysinfo/uptime_test.cpp
+    sysinfo/host_test.cpp
 )
 target_link_libraries(hs_tests PRIVATE hs_core hs_warnings Catch2::Catch2WithMain)
 
