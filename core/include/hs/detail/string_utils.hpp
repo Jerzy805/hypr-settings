@@ -1,6 +1,9 @@
 #pragma once
 
 #include <string_view>
+#include <charconv>
+#include <optional>
+#include <system_error>
 
 namespace hs::detail
 {
@@ -15,5 +18,24 @@ namespace hs::detail
 		}
 
 		return text.substr(first, last - first + 1);
+	}
+
+	template <typename T>
+	inline std::optional<T> parse_number(std::string_view text)
+	{
+		text = trim(text);
+		T value{};
+
+		const auto begin = text.data();
+		const auto end = text.data() + text.size();
+
+		const auto [ptr, ec] = std::from_chars(begin, end, value);
+
+		if (ec != std::errc{} || ptr != end)
+		{
+			return std::nullopt;
+		}
+
+		return value;
 	}
 }
