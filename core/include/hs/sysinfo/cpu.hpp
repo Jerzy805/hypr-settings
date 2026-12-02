@@ -11,6 +11,7 @@
 #include <charconv>
 #include <cstdint>
 #include <system_error>
+#include <filesystem>
 
 namespace hs::sysinfo
 {
@@ -22,8 +23,13 @@ namespace hs::sysinfo
 		std::optional<std::uint32_t> base_freq_khz;
 		std::optional<std::uint32_t> max_freq_khz;
 
-		CpuInfo(std::string model, std::uint32_t threads, std::optional<std::uint32_t> cores) :
-			model(std::move(model)), threads(threads), cores(cores) {}
+		static constexpr const char* base_freq_path = "/sys/devices/system/cpu/cpu0/cpufreq/base_frequency";
+		static constexpr const char* max_freq_path  = "/sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_max_freq";
+
+		CpuInfo(std::string model, std::uint32_t threads, std::optional<std::uint32_t> cores,
+        	std::optional<std::uint32_t> base_freq_khz, std::optional<std::uint32_t> max_freq_khz) : 
+			model(std::move(model)), threads(threads), cores(cores), base_freq_khz(base_freq_khz), 
+			max_freq_khz(max_freq_khz) {}
 
 		static std::optional<int> parse_int(std::string_view text)
 		{
@@ -34,6 +40,15 @@ namespace hs::sysinfo
 				return std::nullopt;
 			}
 			return value;
+		}
+
+		static std::optional<std::uint32_t> read_khz(const std::filesystem::path& path)
+		{
+			const auto text = detail::read_file(path);
+
+			if (!text) return std::nullopt;
+
+			return detail::parse_number<std::uint32_t>(*text);
 		}
 
 		public:
@@ -111,7 +126,7 @@ namespace hs::sysinfo
 				cores_count = static_cast<std::uint32_t>(unique_cores.size());
 			}
 
-			return CpuInfo(std::move(model), threads, cores_count);
+			return CpuInfo(std::move(model), threads, cores_count, std::nullopt, std::nullopt);
 		}
 
 		static std::optional<CpuInfo> from_system()
@@ -123,7 +138,14 @@ namespace hs::sysinfo
 				return std::nullopt;
 			}
 
-			return from_text(*text);
+			auto cpu = from_text(*text);
+
+			if (!cpu) return std::nullopt;
+
+			cpu->base_freq_khz = read_khz(base_freq_path);
+			cpu->max_freq_khz = read_khz(max_freq_path);
+
+			return cpu;
 		}
 
 		// do implementacji
