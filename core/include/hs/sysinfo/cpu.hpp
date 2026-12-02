@@ -133,7 +133,6 @@ namespace hs::sysinfo
 			return cpu;
 		}
 
-		// do implementacji
 		const std::string& get_model() const { return model; }
 		std::uint32_t get_threads() const { return threads; }
 		std::optional<std::uint32_t> get_cores() const { return cores; }
