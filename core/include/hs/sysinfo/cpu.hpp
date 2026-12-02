@@ -3,11 +3,11 @@
 #include <string>
 #include <optional>
 #include <string_view>
-#include <fstream>
 #include <set>
-#include <utility> // dla std::pair
+#include <utility>
 #include <sstream>
 #include <hs/detail/string_utils.hpp>
+#include <hs/detail/file_utils.hpp>
 #include <charconv>
 #include <cstdint>
 #include <system_error>
@@ -116,16 +116,14 @@ namespace hs::sysinfo
 
 		static std::optional<CpuInfo> from_system()
 		{
-			std::ifstream file("/proc/cpuinfo");
+			const auto text = detail::read_file("/proc/cpuinfo");
 
-			if (!file)
+			if (!text)
 			{
 				return std::nullopt;
 			}
 
-			std::ostringstream buffer;
-			buffer << file.rdbuf();
-			return from_text(buffer.str());
+			return from_text(*text);
 		}
 
 		// do implementacji
