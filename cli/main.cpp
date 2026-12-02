@@ -34,7 +34,9 @@ int main()
 		std::cout << mem->get_total_kib() / 1024.0 / 1024.0 << " GiB\n";
 	}
 
-	if (const auto cpu = hs::sysinfo::CpuInfo::from_system())
+	const auto cpu = hs::sysinfo::CpuInfo::from_system();
+
+	if (cpu)
 	{
 		std::cout << cpu->get_model() << '\n'
 				<< cpu->get_threads() << " watkow\n";
@@ -47,5 +49,15 @@ int main()
 	else
 	{
 		std::cout << "nie udalo sie odczytac cpu\n";
+	}
+
+	if (const auto base = cpu->get_base_freq_khz())
+	{
+		std::cout << "baza: " << *base / 1000.0 << " MHz\n";
+	}
+
+	if (const auto max = cpu->get_max_freq_khz())
+	{
+		std::cout << "max: " << *max / 1000.0 << " MHz\n";
 	}
 }

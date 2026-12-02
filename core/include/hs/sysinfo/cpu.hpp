@@ -8,9 +8,7 @@
 #include <sstream>
 #include <hs/detail/string_utils.hpp>
 #include <hs/detail/file_utils.hpp>
-#include <charconv>
 #include <cstdint>
-#include <system_error>
 #include <filesystem>
 
 namespace hs::sysinfo
@@ -31,17 +29,6 @@ namespace hs::sysinfo
 			model(std::move(model)), threads(threads), cores(cores), base_freq_khz(base_freq_khz), 
 			max_freq_khz(max_freq_khz) {}
 
-		static std::optional<int> parse_int(std::string_view text)
-		{
-			int value = 0;
-			auto [ptr, ec] = std::from_chars(text.data(), text.data() + text.size(), value);
-			if (ec != std::errc{} || ptr != text.data() + text.size())
-			{
-				return std::nullopt;
-			}
-			return value;
-		}
-
 		static std::optional<std::uint32_t> read_khz(const std::filesystem::path& path)
 		{
 			const auto text = detail::read_file(path);
@@ -54,8 +41,6 @@ namespace hs::sysinfo
 		public:
 		static std::optional<CpuInfo> from_text(std::string_view cpuinfo_text)
 		{
-			std::set<std::pair<int, int>> phycisal_cores;
-
 			std::istringstream stream{std::string(cpuinfo_text)};
 			std::string line;
 
@@ -102,11 +87,11 @@ namespace hs::sysinfo
 				}
 				else if (key == "physical id")
 				{
-					physical_id = parse_int(value);
+					physical_id = detail::parse_number<int>(value);
 				}
 				else if (key == "core id")
 				{
-					core_id = parse_int(value);
+					core_id = detail::parse_number<int>(value);
 				}
 			}
 
