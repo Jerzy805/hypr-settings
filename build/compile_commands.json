@@ -19,6 +19,18 @@
 },
 {
   "directory": "/home/jerzy/Projekty/Full Hyprland/hypr-settings/build",
+  "command": "/usr/bin/c++ -I\"/home/jerzy/Projekty/Full Hyprland/hypr-settings/core/include\" -I\"/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-src/src/catch2/..\" -I\"/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/generated-includes\" -std=c++20 -Wall -Wextra -Wpedantic -o tests/CMakeFiles/hs_tests.dir/detail/string_utils_test.cpp.o -c \"/home/jerzy/Projekty/Full Hyprland/hypr-settings/tests/detail/string_utils_test.cpp\"",
+  "file": "/home/jerzy/Projekty/Full Hyprland/hypr-settings/tests/detail/string_utils_test.cpp",
+  "output": "/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/CMakeFiles/hs_tests.dir/detail/string_utils_test.cpp.o"
+},
+{
+  "directory": "/home/jerzy/Projekty/Full Hyprland/hypr-settings/build",
+  "command": "/usr/bin/c++ -I\"/home/jerzy/Projekty/Full Hyprland/hypr-settings/core/include\" -I\"/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-src/src/catch2/..\" -I\"/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/generated-includes\" -std=c++20 -Wall -Wextra -Wpedantic -o tests/CMakeFiles/hs_tests.dir/sysinfo/cpu_test.cpp.o -c \"/home/jerzy/Projekty/Full Hyprland/hypr-settings/tests/sysinfo/cpu_test.cpp\"",
+  "file": "/home/jerzy/Projekty/Full Hyprland/hypr-settings/tests/sysinfo/cpu_test.cpp",
+  "output": "/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/CMakeFiles/hs_tests.dir/sysinfo/cpu_test.cpp.o"
+},
+{
+  "directory": "/home/jerzy/Projekty/Full Hyprland/hypr-settings/build",
   "command": "/usr/bin/c++ -I\"/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-src/src/catch2/..\" -I\"/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/generated-includes\" -std=c++20 -o _deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/benchmark/catch_chronometer.cpp.o -c \"/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-src/src/catch2/benchmark/catch_chronometer.cpp\"",
   "file": "/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-src/src/catch2/benchmark/catch_chronometer.cpp",
   "output": "/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/src/CMakeFiles/Catch2.dir/catch2/benchmark/catch_chronometer.cpp.o"

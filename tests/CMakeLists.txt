@@ -14,6 +14,8 @@ endif()
 add_executable(hs_tests
     sysinfo/os_release_test.cpp
     sysinfo/memory_test.cpp
+    detail/string_utils_test.cpp
+    sysinfo/cpu_test.cpp
 )
 target_link_libraries(hs_tests PRIVATE hs_core hs_warnings Catch2::Catch2WithMain)
 
