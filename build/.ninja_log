@@ -149,3 +149,9 @@
 577	721	1796239094532633141	tests/hs_tests	95aa8c4a2040bac5
 577	721	1796239094532633141	tests/hs_tests-b12d07c_tests.cmake	95aa8c4a2040bac5
 577	721	1796239094532633141	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/hs_tests-b12d07c_tests.cmake	95aa8c4a2040bac5
+3	576	1796239164393103427	tests/CMakeFiles/hs_tests.dir/sysinfo/uptime_test.cpp.o	bd6aa925a6031073
+576	702	1796239165091088294	tests/hs_tests	95aa8c4a2040bac5
+576	702	1796239165091088294	tests/hs_tests-b12d07c_tests.cmake	95aa8c4a2040bac5
+576	702	1796239165091088294	/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/tests/hs_tests-b12d07c_tests.cmake	95aa8c4a2040bac5
+2	597	1796239229351706796	cli/CMakeFiles/hs_cli.dir/main.cpp.o	8f2c24126d6c2db5
+597	634	1796239229946799666	cli/hs_cli	a0899c823f18118a

@@ -1,21 +1,12 @@
 #include <hs/sysinfo/os_release.hpp>
 #include <hs/sysinfo/memory.hpp>
 #include <hs/sysinfo/cpu.hpp>
+#include <hs/sysinfo/uptime.hpp>
 #include <iostream>
 
 int main()
 {
 	using hs::sysinfo::OsRelease;
-
-	// const auto fake = OsRelease::from_text(
-	// 	"# komentarz\n"
-	// 	"NAME=\"Arch Linux\"\n"
-	// 	"ID=arch\n"
-	// 	"\n"
-	// 	"BUILD_ID=rolling\n");
-
-	// std::cout << fake.get_name() << " / " << fake.get_id() << " / "
-	//           << fake.get_build_id().value_or("(brak)") << '\n';
 
 	if (const auto real = OsRelease::from_system())
 	{
@@ -59,5 +50,16 @@ int main()
 	if (const auto max = cpu->get_max_freq_khz())
 	{
 		std::cout << "max: " << *max / 1000.0 << " MHz\n";
+	}
+
+	if (const auto up = hs::sysinfo::Uptime::from_system())
+	{
+		std::cout << "uptime: " << up->get_days() << " d "
+				<< up->get_hours() << " h "
+				<< up->get_minutes() << " min\n";
+	}
+	else
+	{
+		std::cout << "nie udalo sie odczytac uptime\n";
 	}
 }

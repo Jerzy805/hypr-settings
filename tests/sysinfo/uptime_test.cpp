@@ -18,3 +18,10 @@ TEST_CASE("Uptime: smieci")
 	REQUIRE_FALSE(Uptime::from_text("").has_value());
 	REQUIRE_FALSE(Uptime::from_text("abc 1.0").has_value());
 }
+
+TEST_CASE("Uptime: from_system zwraca sensowna wartosc")
+{
+	const auto up = Uptime::from_system();
+	REQUIRE(up.has_value());
+	REQUIRE(up->get_total_seconds() > 0);
+}
