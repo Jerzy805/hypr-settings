@@ -242,6 +242,14 @@ build tests/CMakeFiles/hs_tests.dir/detail/file_utils_test.cpp.o: CXX_COMPILER__
   OBJECT_FILE_DIR = tests/CMakeFiles/hs_tests.dir/detail
   TARGET_SUPPORT_DIR = tests/CMakeFiles/hs_tests.dir
 
+build tests/CMakeFiles/hs_tests.dir/sysinfo/uptime_test.cpp.o: CXX_COMPILER__hs_tests_unscanned_ /home/jerzy/Projekty/Full$ Hyprland/hypr-settings/tests/sysinfo/uptime_test.cpp || cmake_object_order_depends_target_hs_tests
+  DEP_FILE = tests/CMakeFiles/hs_tests.dir/sysinfo/uptime_test.cpp.o.d
+  FLAGS = -std=c++20 -Wall -Wextra -Wpedantic
+  INCLUDES = -I"/home/jerzy/Projekty/Full Hyprland/hypr-settings/core/include" -I"/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-src/src/catch2/.." -I"/home/jerzy/Projekty/Full Hyprland/hypr-settings/build/_deps/catch2-build/generated-includes"
+  OBJECT_DIR = tests/CMakeFiles/hs_tests.dir
+  OBJECT_FILE_DIR = tests/CMakeFiles/hs_tests.dir/sysinfo
+  TARGET_SUPPORT_DIR = tests/CMakeFiles/hs_tests.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target hs_tests
@@ -250,7 +258,7 @@ build tests/CMakeFiles/hs_tests.dir/detail/file_utils_test.cpp.o: CXX_COMPILER__
 #############################################
 # Link the executable tests/hs_tests
 
-build tests/hs_tests tests/hs_tests-b12d07c_tests.cmake | ${cmake_ninja_workdir}tests/hs_tests-b12d07c_tests.cmake: CXX_EXECUTABLE_LINKER__hs_tests_ tests/CMakeFiles/hs_tests.dir/sysinfo/os_release_test.cpp.o tests/CMakeFiles/hs_tests.dir/sysinfo/memory_test.cpp.o tests/CMakeFiles/hs_tests.dir/detail/string_utils_test.cpp.o tests/CMakeFiles/hs_tests.dir/sysinfo/cpu_test.cpp.o tests/CMakeFiles/hs_tests.dir/detail/file_utils_test.cpp.o | _deps/catch2-build/src/libCatch2Main.a _deps/catch2-build/src/libCatch2.a || _deps/catch2-build/src/libCatch2.a _deps/catch2-build/src/libCatch2Main.a
+build tests/hs_tests tests/hs_tests-b12d07c_tests.cmake | ${cmake_ninja_workdir}tests/hs_tests-b12d07c_tests.cmake: CXX_EXECUTABLE_LINKER__hs_tests_ tests/CMakeFiles/hs_tests.dir/sysinfo/os_release_test.cpp.o tests/CMakeFiles/hs_tests.dir/sysinfo/memory_test.cpp.o tests/CMakeFiles/hs_tests.dir/detail/string_utils_test.cpp.o tests/CMakeFiles/hs_tests.dir/sysinfo/cpu_test.cpp.o tests/CMakeFiles/hs_tests.dir/detail/file_utils_test.cpp.o tests/CMakeFiles/hs_tests.dir/sysinfo/uptime_test.cpp.o | _deps/catch2-build/src/libCatch2Main.a _deps/catch2-build/src/libCatch2.a || _deps/catch2-build/src/libCatch2.a _deps/catch2-build/src/libCatch2Main.a
   DEP_FILE = tests/CMakeFiles/hs_tests.dir/link.d
   LINK_FLAGS = -Wl,--dependency-file=tests/CMakeFiles/hs_tests.dir/link.d
   LINK_LIBRARIES = _deps/catch2-build/src/libCatch2Main.a  _deps/catch2-build/src/libCatch2.a
