@@ -20,6 +20,7 @@ add_executable(hs_tests
     sysinfo/uptime_test.cpp
     sysinfo/host_test.cpp
     sysinfo/pci_ids_test.cpp
+    sysinfo/gpu_name_test.cpp
 )
 target_link_libraries(hs_tests PRIVATE hs_core hs_warnings Catch2::Catch2WithMain)
 
