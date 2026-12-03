@@ -51,6 +51,8 @@ namespace hs::sysinfo
 
 			while (std::getline(stream, line))
 			{
+				if (!line.empty() && line.back() == '\r') line.pop_back();
+
 				if (line.starts_with('#')) continue; // nie czytamy zakomentowanych linijek
 
 				auto tabs = line.find_first_not_of('\t');
@@ -67,10 +69,14 @@ namespace hs::sysinfo
 				{
 					if (current_vendor)
 					{
-						auto rest = line.substr(1);
-						auto id = parse_hex(rest.substr(0, 4));
-
-						// nie rozumiem co masz na myśli z tym reszta.substr(4) ani detailtrim, w sensie co niby potem mamy robić z tymi danymi
+						const std::string_view rest = std::string_view(line).substr(1);
+						const auto id = parse_hex(rest.substr(0, 4));
+						
+						if (id)
+						{
+							const auto name = detail::trim(rest.substr(4));
+							db.devices[make_key(*current_vendor, *id)] = std::string(name);
+						}
 					}
 				}
 			}
