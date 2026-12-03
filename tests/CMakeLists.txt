@@ -23,6 +23,7 @@ add_executable(hs_tests
     sysinfo/gpu_name_test.cpp
     sysinfo/uevent_test.cpp
     sysinfo/drm_card_test.cpp
+    sysinfo/drm_device_test.cpp
 )
 target_link_libraries(hs_tests PRIVATE hs_core hs_warnings Catch2::Catch2WithMain)
 
