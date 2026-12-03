@@ -1,14 +1,13 @@
 #pragma once
 
-#include <charconv>
 #include <cstdint>
 #include <optional>
 #include <string>
 #include <string_view>
-#include <system_error>
 #include <unordered_map>
 #include <sstream>
 #include <hs/detail/string_utils.hpp>
+#include <hs/detail/file_utils.hpp>
 
 namespace hs::sysinfo
 {
@@ -19,25 +18,6 @@ namespace hs::sysinfo
 		static constexpr std::uint32_t make_key(std::uint16_t vendor, std::uint16_t device)
 		{
 			return (std::uint32_t{vendor} << 16) | device;
-		}
-		
-		static std::optional<std::uint16_t> parse_hex(std::string_view text)
-		{
-			if (text.size() != 4) return std::nullopt;
-
-			const auto begin = text.data();
-			const auto end = begin + text.size();
-
-			std::uint16_t result = 0;
-
-			auto [ptr, ec] = std::from_chars(begin, end, result, 16);
-
-			if (ec != std::errc{} || ptr != end)
-			{
-				return std::nullopt;
-			}
-
-			return result;
 		}
 
 		public:
@@ -57,20 +37,20 @@ namespace hs::sysinfo
 
 				auto tabs = line.find_first_not_of('\t');
 
-				if (tabs == std::string_view::npos)
+				if (tabs == std::string::npos)
 				{
 					continue;
 				}
 				else if (tabs == 0)
 				{
-					current_vendor = parse_hex(line.substr(0, 4));
+					current_vendor = detail::parse_hex(line.substr(0, 4));
 				}
 				else if (tabs == 1)
 				{
 					if (current_vendor)
 					{
 						const std::string_view rest = std::string_view(line).substr(1);
-						const auto id = parse_hex(rest.substr(0, 4));
+						const auto id = detail::parse_hex(rest.substr(0, 4));
 						
 						if (id)
 						{
@@ -82,6 +62,20 @@ namespace hs::sysinfo
 			}
 
 			return db;
+		}
+
+		static PciIds from_system()
+		{
+			for (const char* path : {"/usr/share/hwdata/pci.ids", "/usr/share/misc/pci.ids", 
+				"/usr/share/pci.ids"})
+			{
+				if (auto text = detail::read_file(path))
+				{
+					return from_text(*text);
+				}
+			}
+
+			return PciIds{};
 		}
 
 		std::optional<std::string> device_name(std::uint16_t vendor, std::uint16_t device) const

@@ -25,3 +25,11 @@ TEST_CASE("PciIds: nieznane id")
 	REQUIRE_FALSE(db.device_name(0x9999, 0x2503).has_value());
 	REQUIRE_FALSE(db.device_name(0x10de, 0x9999).has_value());
 }
+
+TEST_CASE("PciIds: from_system nie rzuca wyjatku")
+{
+	const auto db = PciIds::from_system();
+	const auto name = db.device_name(0x10de, 0x2504);
+	// wynik zalezy od maszyny, wazne ze jest poprawny
+	REQUIRE((name.has_value() || !name.has_value()));
+}

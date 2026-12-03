@@ -4,6 +4,7 @@
 #include <charconv>
 #include <optional>
 #include <system_error>
+#include <cstdint>
 
 namespace hs::detail
 {
@@ -37,5 +38,47 @@ namespace hs::detail
 		}
 
 		return value;
+	}
+
+	inline std::optional<std::uint16_t> parse_hex(std::string_view text)
+	{
+		if (text.size() != 4) return std::nullopt;
+
+		const auto begin = text.data();
+		const auto end = begin + text.size();
+
+		std::uint16_t result = 0;
+
+		auto [ptr, ec] = std::from_chars(begin, end, result, 16);
+
+		if (ec != std::errc{} || ptr != end)
+		{
+			return std::nullopt;
+		}
+
+		return result;
+	}
+
+	inline std::optional<std::uint16_t> parse_hex_id(std::string_view text)
+	{
+		text = trim(text);
+
+		if (!text.starts_with("0x")) return std::nullopt;
+
+		text.remove_prefix(2);
+
+		const auto begin = text.data();
+		const auto end = begin + text.size();
+
+		std::uint16_t result = 0;
+
+		const auto [ptr, ec] = std::from_chars(begin, end, result, 16);
+
+		if (ec != std::errc{} || ptr != end)
+		{
+			return std::nullopt;
+		}
+
+		return result;
 	}
 }
