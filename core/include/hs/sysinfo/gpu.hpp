@@ -11,6 +11,7 @@
 #include <hs/sysinfo/drm_device.hpp>
 #include <hs/sysinfo/gpu_name.hpp>
 #include <hs/sysinfo/pci_ids.hpp>
+#include <hs/sysinfo/vram.hpp>
 
 namespace hs::sysinfo
 {
@@ -61,7 +62,7 @@ namespace hs::sysinfo
 					}
 				}
 
-				results.push_back(GpuInfo(std::move(name), std::move(vendor), std::nullopt));
+				results.push_back(GpuInfo(std::move(name), std::move(vendor), read_vram_bytes(drm_dir/card/"device")));
 			}
 
 			return results;
