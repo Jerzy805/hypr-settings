@@ -26,6 +26,7 @@ add_executable(hs_tests
     sysinfo/drm_device_test.cpp
     sysinfo/vram_test.cpp
     sysinfo/gpu_test.cpp
+    sysinfo/dmi_test.cpp
 )
 target_link_libraries(hs_tests PRIVATE hs_core hs_warnings Catch2::Catch2WithMain)
 
