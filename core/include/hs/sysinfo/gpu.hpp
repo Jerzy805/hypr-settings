@@ -17,20 +17,20 @@ namespace hs::sysinfo
 {
 	class GpuInfo
 	{
-		std::string name;
-		std::string vendor;
+		std::string name; // model, np rtx 3060
+		std::string vendor; // dostawca, np nvidia
 		std::optional<std::uint64_t> vram_bytes;
 
 		GpuInfo(std::string name, std::string vendor, std::optional<std::uint64_t> vram_bytes) :
 			name(std::move(name)), vendor(std::move(vendor)), vram_bytes(vram_bytes) {}
 
 		public:
-		static std::vector<GpuInfo> from_system()
+		static std::vector<GpuInfo> from_system() // zwraca wykryte urządzenia gpu
 		{
 			return from_directory("/sys/class/drm", PciIds::from_system());
 		}
 
-		static std::vector<GpuInfo> from_directory(const std::filesystem::path& drm_dir, const PciIds& db)
+		static std::vector<GpuInfo> from_directory(const std::filesystem::path& drm_dir, const PciIds& db) //werwerwr
 		{
 			std::vector<GpuInfo> results;
 
