@@ -1,7 +1,4 @@
-#include <hs/sysinfo/os_release.hpp>
-#include <hs/sysinfo/memory.hpp>
-#include <hs/sysinfo/cpu.hpp>
-#include <hs/sysinfo/uptime.hpp>
+#include <hs/sysinfo/sysinfo.hpp>
 #include <iostream>
 
 int main()
@@ -61,5 +58,10 @@ int main()
 	else
 	{
 		std::cout << "nie udalo sie odczytac uptime\n";
+	}
+
+	for (const auto& gpu : hs::sysinfo::GpuInfo::from_system())
+	{
+		std::cout << "gpu: " << gpu.get_name() << '\n';
 	}
 }
