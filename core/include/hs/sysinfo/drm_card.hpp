@@ -20,6 +20,7 @@ namespace hs::sysinfo
 		return name.find_first_not_of("0123456789") == std::string_view::npos;
 	}
 
+	// zwraca posortowany std::vector kart graficznych
 	inline std::vector<std::string> list_drm_cards(const std::filesystem::path& drm_dir)
 	{
 		std::vector<std::string> cards;
