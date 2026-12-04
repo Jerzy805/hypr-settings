@@ -30,4 +30,13 @@ namespace hs::sysinfo
 
 		return std::string(trimmed); // chyba nie trzbea przekazywać trimmed.begin i end?
 	}
+
+	inline bool has_device_model_chassis(int chassis_type)
+	{
+		switch(chassis_type)
+		{
+			case 8: case 9: case 10: case 13: case 14: case 31: case 32: return true;
+			default: return false;
+		}
+	}
 }

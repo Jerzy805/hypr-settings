@@ -26,3 +26,21 @@ TEST_CASE("clean_dmi_value: wielkosc liter nie ma znaczenia")
 	REQUIRE_FALSE(clean_dmi_value("DEFAULT STRING").has_value());
 	REQUIRE_FALSE(clean_dmi_value("to be filled by o.e.m.").has_value());
 }
+
+using hs::sysinfo::has_device_model_chassis;
+
+TEST_CASE("has_device_model_chassis: laptopy i all-in-one")
+{
+	for (const int type : {8, 9, 10, 13, 14, 31, 32})
+	{
+		REQUIRE(has_device_model_chassis(type));
+	}
+}
+
+TEST_CASE("has_device_model_chassis: reszta")
+{
+	for (const int type : {0, 1, 2, 3, 4, 6, 7, 11, 12, 15, 30, 33, 255, -1})
+	{
+		REQUIRE_FALSE(has_device_model_chassis(type));
+	}
+}
