@@ -7,6 +7,7 @@
 
 namespace hs::sysinfo
 {
+	// klasa odpowiedzialna za pobieranie informacji o nazwie urządzenia oraz wersji kernela linuksa
 	class HostInfo
 	{
 		std::string hostname;
